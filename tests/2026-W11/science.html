@@ -133,7 +133,7 @@ pre#report{white-space:pre-wrap;background:#fff;border:1px solid var(--border);b
 <script>
 (function(){
 "use strict";
-var TEST = JSON.parse(decodeURIComponent(escape(atob("eyJ0ZXN0X2lkIjogIjIwMjYtVzExLXNjaWVuY2UiLCAidGl0bGUiOiAiU2NpZW5jZSIsICJ3ZWVrX2xhYmVsIjogIldlZWsgMTAgKHcvYyAyMyBOb3YgMjAyNikiLCAid2Vla19zaG9ydCI6ICJXayAxMCIsICJzdWJqZWN0X3RhZyI6IG51bGwsICJjYWxjX3Nob3J0IjogIkNhbGN1bGF0b3I6IE5PVCBhbGxvd2VkIiwgIm91dGNvbWVzIjogeyJTMSI6ICJNYWtlIGEgcmVkIGNhYmJhZ2UgaW5kaWNhdG9yIHNhZmVseSAobWV0aG9kIGFuZCBzYWZldHkpIiwgIlMyIjogIlVzZSB0aGUgcmVkIGNhYmJhZ2UgY29sb3VyIGNoYXJ0IHRvIGRlY2lkZSBpZiBhIGxpcXVpZCBpcyBhbiBhY2lkLCBuZXV0cmFsIG9yIGFsa2FsaSIsICJTMyI6ICJQbGFjZSBldmVyeWRheSBzdWJzdGFuY2VzIG9uIHRoZSBwSCBzY2FsZSIsICJTNCI6ICJUZXN0IGNvbW1vbiBpZGVhczogJ2FsbCBhY2lkcyBhcmUgZGFuZ2Vyb3VzJyBhbmQgJ3VuaXZlcnNhbCBpbmRpY2F0b3Igb25seSBoYXMgdHdvIGNvbG91cnMnIiwgIlM1IjogIkV4cGxhaW4gbmV1dHJhbGlzYXRpb24gaW4gZXZlcnlkYXkgbGlmZSAodG9vdGhwYXN0ZSwgaW5kaWdlc3Rpb24gdGFibGV0cykiLCAiUzYiOiAiUmV2aXNpb24gKFdlZWsgOSk6IG5ldXRyYWwgaXMgcEggNywgYW5kIHdoYXQgbmV1dHJhbGlzaW5nIGRvZXMgdG8gcEgifSwgInF1ZXN0aW9ucyI6IFt7InR5cGUiOiAibWMiLCAibG8iOiAiUzEiLCAicHJvbXB0IjogIlRvIG1ha2UgdGhlIHJlZCBjYWJiYWdlIGluZGljYXRvciwgeW91IHBvdXIgPGI+aG90IHdhdGVyPC9iPiBvdmVyIGNob3BwZWQgcmVkIGNhYmJhZ2UgYW5kIGxlYXZlIGl0IGZvciA14oCTMTAgbWludXRlcy4gV2h5PyIsICJvcHRpb25zIjogWyJTbyB0aGUgY29sb3VyZWQgY2hlbWljYWxzIGNvbWUgb3V0IG9mIHRoZSBjYWJiYWdlIGludG8gdGhlIHdhdGVyIiwgIlRvIGNvb2sgdGhlIGNhYmJhZ2Ugc28geW91IGNhbiBlYXQgaXQiLCAiVG8gdHVybiB0aGUgY2FiYmFnZSBpbnRvIGFuIGFjaWQiLCAiVG8gbWFrZSB0aGUgd2F0ZXIgbmV1dHJhbCJdLCAiYW5zd2VyIjogMCwgIndoeSI6ICJUaGUgaG90IHdhdGVyIHB1bGxzIHRoZSBjb2xvdXJlZCBjaGVtaWNhbCBvdXQgb2YgdGhlIGNhYmJhZ2UuIFRoYXQgY29sb3VyZWQgd2F0ZXIgaXMgeW91ciBpbmRpY2F0b3IuIiwgIm1hcmtzIjogMSwgImNhbGMiOiAibm8ifSwgeyJ0eXBlIjogIm1jIiwgImxvIjogIlMxIiwgInByb21wdCI6ICJBZnRlciB0aGUgY2FiYmFnZSBoYXMgc29ha2VkLCB5b3UgdXNlIGEgY29sYW5kZXIuIFdoaWNoIHBhcnQgZG8geW91IDxiPmtlZXA8L2I+IHRvIHVzZSBhcyB0aGUgaW5kaWNhdG9yPyIsICJvcHRpb25zIjogWyJUaGUgY29sb3VyZWQgbGlxdWlkIiwgIlRoZSBjYWJiYWdlIGxlYXZlcyIsICJUaGUgY29sYW5kZXIiLCAiVGhlIGtldHRsZSJdLCAiYW5zd2VyIjogMCwgIndoeSI6ICJNVkEncyBtZXRob2Qgc2F5czogcmVtb3ZlIHRoZSByZWQgY2FiYmFnZSBhbmQga2VlcCB0aGUgbGlxdWlkLiBUaGF0IGxpcXVpZCBpcyB0aGUgaW5kaWNhdG9yIHNvbHV0aW9uLiIsICJtYXJrcyI6IDEsICJjYWxjIjogIm5vIn0sIHsidHlwZSI6ICJtYyIsICJsbyI6ICJTMSIsICJwcm9tcHQiOiAiVGhlIGV4cGVyaW1lbnQgdXNlcyA8Yj53YXRlciBmcm9tIGEga2V0dGxlPC9iPi4gV2hhdCBpcyB0aGUgc2FmZXN0IHRoaW5nIHRvIGRvPyIsICJvcHRpb25zIjogWyJQb3VyIHZlcnkgY2FyZWZ1bGx5IGFuZCBhc2sgYW4gYWR1bHQgdG8gaGVscCIsICJQb3VyIGl0IHF1aWNrbHkgdG8gc3RvcCBpdCBnb2luZyBjb2xkIiwgIlRhc3RlIGEgbGl0dGxlIHRvIGNoZWNrIGl0IGlzIHJlYWR5IiwgIldhbGsgYXJvdW5kIHdpdGggdGhlIGJvd2wgd2hpbGUgaXQgaXMgaG90Il0sICJhbnN3ZXIiOiAwLCAid2h5IjogIlRoZSBsZXNzb24gc2xpZGUgc2F5czogYmUgdmVyeSBjYXJlZnVsIHBvdXJpbmcsIGFuZCBhc2sgYW4gYWR1bHQgZm9yIGhlbHAuIiwgIm1hcmtzIjogMSwgImNhbGMiOiAibm8ifSwgeyJ0eXBlIjogIm1jIiwgImxvIjogIlMyIiwgInByb21wdCI6ICJMZW1vbiBqdWljZSB0dXJucyB0aGUgcmVkIGNhYmJhZ2UgaW5kaWNhdG9yIDxiPnBpbms8L2I+LiBPbiB0aGUgY29sb3VyIGNoYXJ0LCBwaW5rIGlzIGFib3V0IHBIIDIuIFNvIGxlbW9uIGp1aWNlIGlz4oCmIiwgIm9wdGlvbnMiOiBbImFuIGFjaWQiLCAibmV1dHJhbCIsICJhbiBhbGthbGkiLCAibm90IG9uIHRoZSBwSCBzY2FsZSJdLCAiYW5zd2VyIjogMCwgIndoeSI6ICJwSCAyIGlzIGJlbG93IDcsIHNvIGl0IGlzIGFuIGFjaWQuIFRoZSBjaGFydCBnb2VzIHJlZCAocEggMSksIHBpbmsgKDIpLCB2aW9sZXQgKDQpLCBwdXJwbGUgKDYpIGZvciBhY2lkcy4iLCAibWFya3MiOiAxLCAiY2FsYyI6ICJubyJ9LCB7InR5cGUiOiAibWMiLCAibG8iOiAiUzIiLCAicHJvbXB0IjogIlNvYXB5IHdhdGVyIHR1cm5zIHRoZSByZWQgY2FiYmFnZSBpbmRpY2F0b3IgPGI+Z3JlZW48L2I+IChhYm91dCBwSCAxMikuIFNvIHNvYXB5IHdhdGVyIGlz4oCmIiwgIm9wdGlvbnMiOiBbImFuIGFjaWQiLCAibmV1dHJhbCIsICJhbiBhbGthbGkiLCAiYSBzYWx0Il0sICJhbnN3ZXIiOiAyLCAid2h5IjogInBIIDEyIGlzIGFib3ZlIDcsIHNvIGl0IGlzIGFuIGFsa2FsaS4gU29hcCBpcyBhbGthbGluZS4iLCAibWFya3MiOiAxLCAiY2FsYyI6ICJubyJ9LCB7InR5cGUiOiAibWMiLCAibG8iOiAiUzIiLCAicHJvbXB0IjogIldoaWNoIGNvbG91ciBkb2VzIHRoZSByZWQgY2FiYmFnZSBpbmRpY2F0b3IgZ28gaW4gYSA8Yj5uZXV0cmFsPC9iPiBsaXF1aWQgc3VjaCBhcyBwdXJlIHdhdGVyPyIsICJvcHRpb25zIjogWyJSZWQiLCAiUHVycGxlIiwgIkdyZWVuIiwgIlllbGxvdyJdLCAiYW5zd2VyIjogMSwgIndoeSI6ICJPbiB0aGUgY2hhcnQsIHB1cnBsZSAocEggNikgYW5kIGluZGlnbyAocEggOCkgc2l0IGVpdGhlciBzaWRlIG9mIG5ldXRyYWwgKHBIIDcpLiBQdXJwbGUgaXMgdGhlIG5ldXRyYWwgY29sb3VyLiIsICJtYXJrcyI6IDEsICJjYWxjIjogIm5vIn0sIHsidHlwZSI6ICJtYyIsICJsbyI6ICJTMyIsICJwcm9tcHQiOiAiVXNpbmcgdGhlIHBIIHNjYWxlIGZyb20gdGhlIHJldmlzaW9uIGxlc3Nvbiwgd2hpY2ggc3Vic3RhbmNlIGlzIHRoZSA8Yj5zdHJvbmdlc3QgYWxrYWxpPC9iPj8iLCAib3B0aW9ucyI6IFsiQmF0dGVyeSBhY2lkIChwSCAwKSIsICJMZW1vbiBqdWljZSAocEggMikiLCAiV2F0ZXIgKHBIIDcpIiwgIkRyYWluIGNsZWFuZXIgKHBIIDE0KSJdLCAiYW5zd2VyIjogMywgIndoeSI6ICJUaGUgaGlnaGVyIHRoZSBwSCBhYm92ZSA3LCB0aGUgc3Ryb25nZXIgdGhlIGFsa2FsaS4gcEggMTQgaXMgdGhlIHN0cm9uZ2VzdCBhbGthbGkuIiwgIm1hcmtzIjogMSwgImNhbGMiOiAibm8ifSwgeyJ0eXBlIjogIm1jIiwgImxvIjogIlMzIiwgInByb21wdCI6ICJXaGljaCBwYWlyIGFyZSA8Yj5ib3RoIGFsa2FsaXM8L2I+PyIsICJvcHRpb25zIjogWyJCYWtpbmcgc29kYSBhbmQgc29hcCIsICJMZW1vbiBqdWljZSBhbmQgdG9tYXRvIiwgIk1pbGsgYW5kIHZpbmVnYXIiLCAiV2F0ZXIgYW5kIGJhdHRlcnkgYWNpZCJdLCAiYW5zd2VyIjogMCwgIndoeSI6ICJCYWtpbmcgc29kYSAoYWJvdXQgcEggOSkgYW5kIHNvYXAgKGFib3V0IHBIIDEyKSBhcmUgYWJvdmUgNy4gTGVtb24sIHRvbWF0bywgbWlsayBhbmQgdmluZWdhciBhcmUgYWNpZHM7IHdhdGVyIGlzIG5ldXRyYWwuIiwgIm1hcmtzIjogMSwgImNhbGMiOiAibm8ifSwgeyJ0eXBlIjogIm1jIiwgImxvIjogIlM0IiwgInByb21wdCI6ICJUcnVlIG9yIGZhbHNlPyA8Yj7igJxBbGwgYWNpZHMgYXJlIGRhbmdlcm91cy7igJ08L2I+IiwgIm9wdGlvbnMiOiBbIkZhbHNlIOKAkyBzb21lIGFjaWRzLCBzdWNoIGFzIGxlbW9uIGp1aWNlIGFuZCB2aW5lZ2FyLCBhcmUgc2FmZSB0byBlYXQuIE9ubHkgc3Ryb25nIG9yIGNvbmNlbnRyYXRlZCBhY2lkcyBhcmUgY29ycm9zaXZlLiIsICJUcnVlIOKAkyBldmVyeSBhY2lkIGJ1cm5zIHNraW4iLCAiVHJ1ZSDigJMgYWNpZHMgYXJlIGFsd2F5cyBwb2lzb25vdXMiLCAiRmFsc2Ug4oCTIGFjaWRzIGFyZSBuZXZlciBkYW5nZXJvdXMiXSwgImFuc3dlciI6IDAsICJ3aHkiOiAiQWNpZHMgY29tZSBpbiBzdHJlbmd0aHMuIFdlYWsgYWNpZHMgYXJlIGluIGZvb2QsIGJ1dCBzdHJvbmcgYWNpZHMgYXJlIGNvcnJvc2l2ZSBhbmQgbmVlZCBjYXJlLiIsICJtYXJrcyI6IDEsICJjYWxjIjogIm5vIn0sIHsidHlwZSI6ICJtYyIsICJsbyI6ICJTNCIsICJwcm9tcHQiOiAiVHJ1ZSBvciBmYWxzZT8gPGI+4oCcVW5pdmVyc2FsIGluZGljYXRvciBvbmx5IHNob3dzIHR3byBjb2xvdXJzLuKAnTwvYj4iLCAib3B0aW9ucyI6IFsiRmFsc2Ug4oCTIGl0IHNob3dzIGEgd2hvbGUgcmFuZ2Ugb2YgY29sb3VycywgZnJvbSByZWQgZm9yIHN0cm9uZyBhY2lkcyB0aHJvdWdoIGdyZWVuIGZvciBuZXV0cmFsIHRvIHB1cnBsZSBmb3Igc3Ryb25nIGFsa2FsaXMiLCAiVHJ1ZSDigJMgaXQgaXMgb25seSByZWQgb3IgYmx1ZSIsICJUcnVlIOKAkyBpdCBpcyBvbmx5IGdyZWVuIG9yIHB1cnBsZSIsICJGYWxzZSDigJMgaXQgaXMgYWx3YXlzIGdyZWVuIl0sICJhbnN3ZXIiOiAwLCAid2h5IjogIlVuaXZlcnNhbCBpbmRpY2F0b3IgY2hhbmdlcyB0aHJvdWdoIG1hbnkgY29sb3Vycywgc28gaXQgdGVsbHMgeW91IGhvdyBzdHJvbmcgYW4gYWNpZCBvciBhbGthbGkgaXMuIExpdG11cy1zdHlsZSBpbmRpY2F0b3JzIG9ubHkgc2hvdyB0d28uIiwgIm1hcmtzIjogMSwgImNhbGMiOiAibm8ifSwgeyJ0eXBlIjogIm1jIiwgImxvIjogIlM1IiwgInByb21wdCI6ICJJbmRpZ2VzdGlvbiB0YWJsZXRzIGNvbnRhaW4gYW4gPGI+YWxrYWxpPC9iPi4gV2hhdCBkbyB0aGV5IGRvIGluIHlvdXIgc3RvbWFjaD8iLCAib3B0aW9ucyI6IFsiVGhleSBuZXV0cmFsaXNlIHRoZSBleHRyYSBhY2lkIiwgIlRoZXkgYWRkIG1vcmUgYWNpZCIsICJUaGV5IHR1cm4gdGhlIGFjaWQgaW50byBzdWdhciIsICJUaGV5IG1ha2UgdGhlIHN0b21hY2ggaG90dGVyIl0sICJhbnN3ZXIiOiAwLCAid2h5IjogIlRoZSBhbGthbGkgcmVhY3RzIHdpdGggdGhlIHN0b21hY2ggYWNpZCBhbmQgbmV1dHJhbGlzZXMgaXQsIHNvIHRoZSBwSCBtb3ZlcyB0b3dhcmRzIDcuIiwgIm1hcmtzIjogMSwgImNhbGMiOiAibm8ifSwgeyJ0eXBlIjogIm1jIiwgImxvIjogIlM2IiwgInByb21wdCI6ICI8c3BhbiBjbGFzcz0ndGFnLW9sZCc+RnJvbSBXZWVrIDk8L3NwYW4+IFdoZW4gYW4gYWNpZCBpcyA8Yj5uZXV0cmFsaXNlZDwvYj4sIHdoYXQgaGFwcGVucyB0byBpdHMgcEg/IiwgIm9wdGlvbnMiOiBbIkl0IG1vdmVzIHRvd2FyZHMgNyIsICJJdCBtb3ZlcyB0b3dhcmRzIDAiLCAiSXQgbW92ZXMgdG93YXJkcyAxNCIsICJJdCBzdGF5cyB0aGUgc2FtZSJdLCAiYW5zd2VyIjogMCwgIndoeSI6ICJOZXV0cmFsaXNpbmcgYW4gYWNpZCB3aXRoIGFuIGFsa2FsaSAob3IgYW4gYWxrYWxpIHdpdGggYW4gYWNpZCkgYnJpbmdzIHRoZSBwSCB0b3dhcmRzIDcsIHdoaWNoIGlzIG5ldXRyYWwuIiwgIm1hcmtzIjogMSwgImNhbGMiOiAibm8ifSwgeyJ0eXBlIjogInNob3J0IiwgImxvIjogIlM2IiwgInByb21wdCI6ICI8c3BhbiBjbGFzcz0ndGFnLW9sZCc+RnJvbSBXZWVrIDk8L3NwYW4+IFdoYXQgaXMgdGhlIHBIIG51bWJlciBvZiBhIDxiPm5ldXRyYWw8L2I+IHN1YnN0YW5jZT8gV3JpdGUgdGhlIG51bWJlci4iLCAiYW5zd2VyIjogIjciLCAiYWNjZXB0IjogWyI3Il0sICJraW5kIjogIm51bSIsICJwbGFjZWhvbGRlciI6ICJhIG51bWJlciIsICJ3aHkiOiAiTmV1dHJhbCBpcyBwSCA3LiBBY2lkcyBhcmUgYmVsb3cgNyBhbmQgYWxrYWxpcyBhcmUgYWJvdmUgNy4iLCAibWFya3MiOiAxLCAiY2FsYyI6ICJubyJ9LCB7InR5cGUiOiAid3JpdHRlbiIsICJsbyI6ICJTMSIsICJwcm9tcHQiOiAiPGI+RGVzY3JpYmUgaG93IHRvIG1ha2UgYSByZWQgY2FiYmFnZSBpbmRpY2F0b3IuPC9iPiBJbmNsdWRlIDxiPm9uZSBzYWZldHkgcG9pbnQ8L2I+Ljxicj5Xcml0ZSAy4oCTNCBzZW50ZW5jZXMuIiwgImFuc3dlciI6ICJNb2RlbDogQ2hvcCB0aGUgcmVkIGNhYmJhZ2UgYW5kIHB1dCBpdCBpbiBhIGJvd2wuIFBvdXIgaG90IHdhdGVyIGZyb20gYSBrZXR0bGUgb3ZlciBpdCBhbmQgbGVhdmUgaXQgZm9yIDXigJMxMCBtaW51dGVzIHNvIHRoZSBjb2xvdXIgY29tZXMgb3V0LiBVc2UgYSBjb2xhbmRlciB0byByZW1vdmUgdGhlIGNhYmJhZ2UgYW5kIGtlZXAgdGhlIGNvbG91cmVkIGxpcXVpZCwgd2hpY2ggaXMgdGhlIGluZGljYXRvci4gU2FmZXR5OiBiZSB2ZXJ5IGNhcmVmdWwgcG91cmluZyB0aGUgaG90IHdhdGVyIGFuZCBhc2sgYW4gYWR1bHQgdG8gaGVscC4iLCAicGxhY2Vob2xkZXIiOiAiRmlyc3QgSeKApiBUaGVuIEnigKYgVG8gc3RheSBzYWZlIEnigKYiLCAid2h5IjogIlNvYWssIHN0cmFpbiAoa2VlcCB0aGUgbGlxdWlkKSwgYW5kIGJlIGNhcmVmdWwgd2l0aCBib2lsaW5nIHdhdGVyLiIsICJtYXJrcyI6IDMsICJjYWxjIjogIm5vIn0sIHsidHlwZSI6ICJ3cml0dGVuIiwgImxvIjogIlM1IiwgInByb21wdCI6ICI8Yj5FeHBsYWluIGhvdyBicnVzaGluZyB5b3VyIHRlZXRoIHdpdGggdG9vdGhwYXN0ZSBoZWxwcy48L2I+PGJyPlVzZSB0aGUgd29yZHMgPGI+YWNpZDwvYj4sIDxiPmFsa2FsaTwvYj4gYW5kIDxiPm5ldXRyYWxpc2U8L2I+LiBXcml0ZSAy4oCTMyBzZW50ZW5jZXMuIiwgImFuc3dlciI6ICJNb2RlbDogVG9vdGhwYXN0ZSBpcyBhIHdlYWsgYWxrYWxpLiBCYWN0ZXJpYSBhbmQgc3VnYXJ5IGZvb2QgbWFrZSBhY2lkIGluIG91ciBtb3V0aHMsIHdoaWNoIGNhbiBkYW1hZ2UgdGVldGguIFRoZSBhbGthbGkgaW4gdGhlIHRvb3RocGFzdGUgbmV1dHJhbGlzZXMgdGhlIGFjaWQsIHNvIHRoZSBwSCBtb3ZlcyB0b3dhcmRzIDcgYW5kIG91ciB0ZWV0aCBhcmUgcHJvdGVjdGVkLiIsICJwbGFjZWhvbGRlciI6ICJUb290aHBhc3RlIGlz4oCmIFRoZSBhY2lkIGluIG15IG1vdXRoIGNvbWVzIGZyb23igKYgVGhlIHRvb3RocGFzdGXigKYiLCAid2h5IjogIlRvb3RocGFzdGUgaXMgYSB3ZWFrIGFsa2FsaSB0aGF0IG5ldXRyYWxpc2VzIHRoZSBhY2lkIG1hZGUgYnkgYmFjdGVyaWEgYW5kIHN1Z2FyeSBmb29kLiIsICJtYXJrcyI6IDMsICJjYWxjIjogIm5vIn1dfQ=="))));
+var TEST = JSON.parse(decodeURIComponent(escape(atob("eyJ0ZXN0X2lkIjogIjIwMjYtVzExLXNjaWVuY2UiLCAidGl0bGUiOiAiU2NpZW5jZSIsICJ3ZWVrX2xhYmVsIjogIldlZWsgMTAgKHcvYyAyMyBOb3YgMjAyNikiLCAid2Vla19zaG9ydCI6ICJXayAxMCIsICJzdWJqZWN0X3RhZyI6IG51bGwsICJjYWxjX3Nob3J0IjogIkNhbGN1bGF0b3I6IE5PVCBhbGxvd2VkIiwgIm91dGNvbWVzIjogeyJTMSI6ICJNYWtlIGEgcmVkIGNhYmJhZ2UgaW5kaWNhdG9yIHNhZmVseSAobWV0aG9kIGFuZCBzYWZldHkpIiwgIlMyIjogIlVzZSB0aGUgcmVkIGNhYmJhZ2UgY29sb3VyIGNoYXJ0IHRvIGRlY2lkZSBpZiBhIGxpcXVpZCBpcyBhbiBhY2lkLCBuZXV0cmFsIG9yIGFsa2FsaSIsICJTMyI6ICJQbGFjZSBldmVyeWRheSBzdWJzdGFuY2VzIG9uIHRoZSBwSCBzY2FsZSIsICJTNCI6ICJUZXN0IGNvbW1vbiBpZGVhczogJ2FsbCBhY2lkcyBhcmUgZGFuZ2Vyb3VzJyBhbmQgJ3VuaXZlcnNhbCBpbmRpY2F0b3Igb25seSBoYXMgdHdvIGNvbG91cnMnIiwgIlM1IjogIkV4cGxhaW4gbmV1dHJhbGlzYXRpb24gaW4gZXZlcnlkYXkgbGlmZSAodG9vdGhwYXN0ZSwgaW5kaWdlc3Rpb24gdGFibGV0cykiLCAiUzYiOiAiUmV2aXNpb24gKFdlZWsgOSk6IG5ldXRyYWwgaXMgcEggNywgYW5kIHdoYXQgbmV1dHJhbGlzaW5nIGRvZXMgdG8gcEgifSwgInF1ZXN0aW9ucyI6IFt7InR5cGUiOiAibWMiLCAibG8iOiAiUzEiLCAicHJvbXB0IjogIlRvIG1ha2UgdGhlIHJlZCBjYWJiYWdlIGluZGljYXRvciwgeW91IHBvdXIgPGI+aG90IHdhdGVyPC9iPiBvdmVyIGNob3BwZWQgcmVkIGNhYmJhZ2UgYW5kIGxlYXZlIGl0IGZvciA14oCTMTAgbWludXRlcy4gV2h5PyIsICJvcHRpb25zIjogWyJTbyB0aGUgY29sb3VyZWQgY2hlbWljYWxzIGNvbWUgb3V0IG9mIHRoZSBjYWJiYWdlIGludG8gdGhlIHdhdGVyIiwgIlRvIGNvb2sgdGhlIGNhYmJhZ2Ugc28geW91IGNhbiBlYXQgaXQiLCAiVG8gdHVybiB0aGUgY2FiYmFnZSBpbnRvIGFuIGFjaWQiLCAiVG8gbWFrZSB0aGUgd2F0ZXIgbmV1dHJhbCJdLCAiYW5zd2VyIjogMCwgIndoeSI6ICJUaGUgaG90IHdhdGVyIHB1bGxzIHRoZSBjb2xvdXJlZCBjaGVtaWNhbCBvdXQgb2YgdGhlIGNhYmJhZ2UuIFRoYXQgY29sb3VyZWQgd2F0ZXIgaXMgeW91ciBpbmRpY2F0b3IuIiwgIm1hcmtzIjogMSwgImNhbGMiOiAibm8ifSwgeyJ0eXBlIjogIm1jIiwgImxvIjogIlMxIiwgInByb21wdCI6ICJBZnRlciB0aGUgY2FiYmFnZSBoYXMgc29ha2VkLCB5b3UgdXNlIGEgY29sYW5kZXIuIFdoaWNoIHBhcnQgZG8geW91IDxiPmtlZXA8L2I+IHRvIHVzZSBhcyB0aGUgaW5kaWNhdG9yPyIsICJvcHRpb25zIjogWyJUaGUgY29sb3VyZWQgbGlxdWlkIiwgIlRoZSBjYWJiYWdlIGxlYXZlcyIsICJUaGUgY29sYW5kZXIiLCAiVGhlIGtldHRsZSJdLCAiYW5zd2VyIjogMCwgIndoeSI6ICJNVkEncyBtZXRob2Qgc2F5czogcmVtb3ZlIHRoZSByZWQgY2FiYmFnZSBhbmQga2VlcCB0aGUgbGlxdWlkLiBUaGF0IGxpcXVpZCBpcyB0aGUgaW5kaWNhdG9yIHNvbHV0aW9uLiIsICJtYXJrcyI6IDEsICJjYWxjIjogIm5vIn0sIHsidHlwZSI6ICJtYyIsICJsbyI6ICJTMSIsICJwcm9tcHQiOiAiVGhlIGV4cGVyaW1lbnQgdXNlcyA8Yj53YXRlciBmcm9tIGEga2V0dGxlPC9iPi4gV2hhdCBpcyB0aGUgc2FmZXN0IHRoaW5nIHRvIGRvPyIsICJvcHRpb25zIjogWyJQb3VyIHZlcnkgY2FyZWZ1bGx5IGFuZCBhc2sgYW4gYWR1bHQgdG8gaGVscCIsICJQb3VyIGl0IHF1aWNrbHkgdG8gc3RvcCBpdCBnb2luZyBjb2xkIiwgIlRhc3RlIGEgbGl0dGxlIHRvIGNoZWNrIGl0IGlzIHJlYWR5IiwgIldhbGsgYXJvdW5kIHdpdGggdGhlIGJvd2wgd2hpbGUgaXQgaXMgaG90Il0sICJhbnN3ZXIiOiAwLCAid2h5IjogIlRoZSBsZXNzb24gc2xpZGUgc2F5czogYmUgdmVyeSBjYXJlZnVsIHBvdXJpbmcsIGFuZCBhc2sgYW4gYWR1bHQgZm9yIGhlbHAuIiwgIm1hcmtzIjogMSwgImNhbGMiOiAibm8ifSwgeyJ0eXBlIjogIm1jIiwgImxvIjogIlMyIiwgInByb21wdCI6ICJMZW1vbiBqdWljZSB0dXJucyB0aGUgcmVkIGNhYmJhZ2UgaW5kaWNhdG9yIDxiPnBpbms8L2I+LiBPbiB0aGUgY29sb3VyIGNoYXJ0LCBwaW5rIGlzIGFib3V0IHBIIDIuIFNvIGxlbW9uIGp1aWNlIGlz4oCmIiwgIm9wdGlvbnMiOiBbImFuIGFjaWQiLCAibmV1dHJhbCIsICJhbiBhbGthbGkiLCAibm90IG9uIHRoZSBwSCBzY2FsZSJdLCAiYW5zd2VyIjogMCwgIndoeSI6ICJwSCAyIGlzIGJlbG93IDcsIHNvIGl0IGlzIGFuIGFjaWQuIFRoZSBjaGFydCBnb2VzIHJlZCAocEggMSksIHBpbmsgKDIpLCB2aW9sZXQgKDQpLCBwdXJwbGUgKDYpIGZvciBhY2lkcy4iLCAibWFya3MiOiAxLCAiY2FsYyI6ICJubyJ9LCB7InR5cGUiOiAibWMiLCAibG8iOiAiUzIiLCAicHJvbXB0IjogIlNvYXB5IHdhdGVyIHR1cm5zIHRoZSByZWQgY2FiYmFnZSBpbmRpY2F0b3IgPGI+Z3JlZW48L2I+IChhYm91dCBwSCAxMikuIFNvIHNvYXB5IHdhdGVyIGlz4oCmIiwgIm9wdGlvbnMiOiBbImFuIGFjaWQiLCAibmV1dHJhbCIsICJhbiBhbGthbGkiLCAiYSBzYWx0Il0sICJhbnN3ZXIiOiAyLCAid2h5IjogInBIIDEyIGlzIGFib3ZlIDcsIHNvIGl0IGlzIGFuIGFsa2FsaS4gU29hcCBpcyBhbGthbGluZS4iLCAibWFya3MiOiAxLCAiY2FsYyI6ICJubyJ9LCB7InR5cGUiOiAibWMiLCAibG8iOiAiUzIiLCAicHJvbXB0IjogIldoaWNoIGNvbG91ciBkb2VzIHRoZSByZWQgY2FiYmFnZSBpbmRpY2F0b3IgZ28gaW4gYSA8Yj5uZXV0cmFsPC9iPiBsaXF1aWQgc3VjaCBhcyBwdXJlIHdhdGVyPyIsICJvcHRpb25zIjogWyJSZWQiLCAiUHVycGxlIiwgIkdyZWVuIiwgIlllbGxvdyJdLCAiYW5zd2VyIjogMSwgIndoeSI6ICJPbiB0aGUgY2hhcnQsIHB1cnBsZSAocEggNikgYW5kIGluZGlnbyAocEggOCkgc2l0IGVpdGhlciBzaWRlIG9mIG5ldXRyYWwgKHBIIDcpLiBQdXJwbGUgaXMgdGhlIG5ldXRyYWwgY29sb3VyLiIsICJtYXJrcyI6IDEsICJjYWxjIjogIm5vIn0sIHsidHlwZSI6ICJtYyIsICJsbyI6ICJTMyIsICJwcm9tcHQiOiAiVXNpbmcgdGhlIHBIIHNjYWxlIGZyb20gdGhlIHJldmlzaW9uIGxlc3Nvbiwgd2hpY2ggc3Vic3RhbmNlIGlzIHRoZSA8Yj5zdHJvbmdlc3QgYWxrYWxpPC9iPj8iLCAib3B0aW9ucyI6IFsiQmF0dGVyeSBhY2lkIChwSCAwKSIsICJMZW1vbiBqdWljZSAocEggMikiLCAiV2F0ZXIgKHBIIDcpIiwgIkRyYWluIGNsZWFuZXIgKHBIIDE0KSJdLCAiYW5zd2VyIjogMywgIndoeSI6ICJUaGUgaGlnaGVyIHRoZSBwSCBhYm92ZSA3LCB0aGUgc3Ryb25nZXIgdGhlIGFsa2FsaS4gcEggMTQgaXMgdGhlIHN0cm9uZ2VzdCBhbGthbGkuIiwgIm1hcmtzIjogMSwgImNhbGMiOiAibm8ifSwgeyJ0eXBlIjogIm1jIiwgImxvIjogIlMzIiwgInByb21wdCI6ICJXaGljaCBwYWlyIGFyZSA8Yj5ib3RoIGFsa2FsaXM8L2I+PyIsICJvcHRpb25zIjogWyJCYWtpbmcgc29kYSBhbmQgc29hcCIsICJMZW1vbiBqdWljZSBhbmQgdG9tYXRvIiwgIk1pbGsgYW5kIHZpbmVnYXIiLCAiV2F0ZXIgYW5kIGJhdHRlcnkgYWNpZCJdLCAiYW5zd2VyIjogMCwgIndoeSI6ICJCYWtpbmcgc29kYSAoYWJvdXQgcEggOSkgYW5kIHNvYXAgKGFib3V0IHBIIDEyKSBhcmUgYWJvdmUgNy4gTGVtb24sIHRvbWF0bywgbWlsayBhbmQgdmluZWdhciBhcmUgYWNpZHM7IHdhdGVyIGlzIG5ldXRyYWwuIiwgIm1hcmtzIjogMSwgImNhbGMiOiAibm8ifSwgeyJ0eXBlIjogIm1jIiwgImxvIjogIlM0IiwgInByb21wdCI6ICJUcnVlIG9yIGZhbHNlPyA8Yj7igJxBbGwgYWNpZHMgYXJlIGRhbmdlcm91cy7igJ08L2I+IiwgIm9wdGlvbnMiOiBbIkZhbHNlIOKAkyBzb21lIGFjaWRzLCBzdWNoIGFzIGxlbW9uIGp1aWNlIGFuZCB2aW5lZ2FyLCBhcmUgc2FmZSB0byBlYXQuIE9ubHkgc3Ryb25nIG9yIGNvbmNlbnRyYXRlZCBhY2lkcyBhcmUgY29ycm9zaXZlLiIsICJUcnVlIOKAkyBldmVyeSBhY2lkIGJ1cm5zIHNraW4iLCAiVHJ1ZSDigJMgYWNpZHMgYXJlIGFsd2F5cyBwb2lzb25vdXMiLCAiRmFsc2Ug4oCTIGFjaWRzIGFyZSBuZXZlciBkYW5nZXJvdXMiXSwgImFuc3dlciI6IDAsICJ3aHkiOiAiQWNpZHMgY29tZSBpbiBzdHJlbmd0aHMuIFdlYWsgYWNpZHMgYXJlIGluIGZvb2QsIGJ1dCBzdHJvbmcgYWNpZHMgYXJlIGNvcnJvc2l2ZSBhbmQgbmVlZCBjYXJlLiIsICJtYXJrcyI6IDEsICJjYWxjIjogIm5vIn0sIHsidHlwZSI6ICJtYyIsICJsbyI6ICJTNCIsICJwcm9tcHQiOiAiVHJ1ZSBvciBmYWxzZT8gPGI+4oCcVW5pdmVyc2FsIGluZGljYXRvciBvbmx5IHNob3dzIHR3byBjb2xvdXJzLuKAnTwvYj4iLCAib3B0aW9ucyI6IFsiRmFsc2Ug4oCTIGl0IHNob3dzIGEgd2hvbGUgcmFuZ2Ugb2YgY29sb3VycywgZnJvbSByZWQgZm9yIHN0cm9uZyBhY2lkcyB0aHJvdWdoIGdyZWVuIGZvciBuZXV0cmFsIHRvIHB1cnBsZSBmb3Igc3Ryb25nIGFsa2FsaXMiLCAiVHJ1ZSDigJMgaXQgaXMgb25seSByZWQgb3IgYmx1ZSIsICJUcnVlIOKAkyBpdCBpcyBvbmx5IGdyZWVuIG9yIHB1cnBsZSIsICJGYWxzZSDigJMgaXQgaXMgYWx3YXlzIGdyZWVuIl0sICJhbnN3ZXIiOiAwLCAid2h5IjogIlVuaXZlcnNhbCBpbmRpY2F0b3IgY2hhbmdlcyB0aHJvdWdoIG1hbnkgY29sb3Vycywgc28gaXQgdGVsbHMgeW91IGhvdyBzdHJvbmcgYW4gYWNpZCBvciBhbGthbGkgaXMuIExpdG11cy1zdHlsZSBpbmRpY2F0b3JzIG9ubHkgc2hvdyB0d28uIiwgIm1hcmtzIjogMSwgImNhbGMiOiAibm8ifSwgeyJ0eXBlIjogIm1jIiwgImxvIjogIlM1IiwgInByb21wdCI6ICJJbmRpZ2VzdGlvbiB0YWJsZXRzIGNvbnRhaW4gYW4gPGI+YWxrYWxpPC9iPi4gV2hhdCBkbyB0aGV5IGRvIGluIHlvdXIgc3RvbWFjaD8iLCAib3B0aW9ucyI6IFsiVGhleSBuZXV0cmFsaXNlIHRoZSBleHRyYSBhY2lkIiwgIlRoZXkgYWRkIG1vcmUgYWNpZCIsICJUaGV5IHR1cm4gdGhlIGFjaWQgaW50byBzdWdhciIsICJUaGV5IG1ha2UgdGhlIHN0b21hY2ggaG90dGVyIl0sICJhbnN3ZXIiOiAwLCAid2h5IjogIlRoZSBhbGthbGkgcmVhY3RzIHdpdGggdGhlIHN0b21hY2ggYWNpZCBhbmQgbmV1dHJhbGlzZXMgaXQsIHNvIHRoZSBwSCBtb3ZlcyB0b3dhcmRzIDcuIiwgIm1hcmtzIjogMSwgImNhbGMiOiAibm8ifSwgeyJ0eXBlIjogIm1jIiwgImxvIjogIlM2IiwgInByb21wdCI6ICI8c3BhbiBjbGFzcz0ndGFnLW9sZCc+RnJvbSBXZWVrIDk8L3NwYW4+IFdoZW4gYW4gYWNpZCBpcyA8Yj5uZXV0cmFsaXNlZDwvYj4sIHdoYXQgaGFwcGVucyB0byBpdHMgcEg/IiwgIm9wdGlvbnMiOiBbIkl0IG1vdmVzIHRvd2FyZHMgNyIsICJJdCBtb3ZlcyB0b3dhcmRzIDAiLCAiSXQgbW92ZXMgdG93YXJkcyAxNCIsICJJdCBzdGF5cyB0aGUgc2FtZSJdLCAiYW5zd2VyIjogMCwgIndoeSI6ICJOZXV0cmFsaXNpbmcgYW4gYWNpZCB3aXRoIGFuIGFsa2FsaSAob3IgYW4gYWxrYWxpIHdpdGggYW4gYWNpZCkgYnJpbmdzIHRoZSBwSCB0b3dhcmRzIDcsIHdoaWNoIGlzIG5ldXRyYWwuIiwgIm1hcmtzIjogMSwgImNhbGMiOiAibm8ifSwgeyJ0eXBlIjogInNob3J0IiwgImxvIjogIlM2IiwgInByb21wdCI6ICI8c3BhbiBjbGFzcz0ndGFnLW9sZCc+RnJvbSBXZWVrIDk8L3NwYW4+IFdoYXQgaXMgdGhlIHBIIG51bWJlciBvZiBhIDxiPm5ldXRyYWw8L2I+IHN1YnN0YW5jZT8gV3JpdGUgdGhlIG51bWJlci4iLCAiYW5zd2VyIjogIjciLCAiYWNjZXB0IjogWyI3Il0sICJraW5kIjogIm51bSIsICJwbGFjZWhvbGRlciI6ICJhIG51bWJlciIsICJ3aHkiOiAiTmV1dHJhbCBpcyBwSCA3LiBBY2lkcyBhcmUgYmVsb3cgNyBhbmQgYWxrYWxpcyBhcmUgYWJvdmUgNy4iLCAibWFya3MiOiAxLCAiY2FsYyI6ICJubyIsICJmb3JtcyI6IFt7InJlIjogIig/PCFbQS1aYS16XSkoPyFwSCg/IVtBLVphLXpdKSlbcFBdW2hIXSg/IVtBLVphLXpdKSIsICJub3RlIjogIidwaCcgLyAnUEgnIHNob3VsZCBiZSB3cml0dGVuICdwSCcgKHNtYWxsIHAsIGNhcGl0YWwgSCkifV19LCB7InR5cGUiOiAid3JpdHRlbiIsICJsbyI6ICJTMSIsICJwcm9tcHQiOiAiPGI+RGVzY3JpYmUgaG93IHRvIG1ha2UgYSByZWQgY2FiYmFnZSBpbmRpY2F0b3IuPC9iPiBJbmNsdWRlIDxiPm9uZSBzYWZldHkgcG9pbnQ8L2I+Ljxicj5Xcml0ZSAy4oCTNCBzZW50ZW5jZXMuIiwgImFuc3dlciI6ICJNb2RlbDogQ2hvcCB0aGUgcmVkIGNhYmJhZ2UgYW5kIHB1dCBpdCBpbiBhIGJvd2wuIFBvdXIgaG90IHdhdGVyIGZyb20gYSBrZXR0bGUgb3ZlciBpdCBhbmQgbGVhdmUgaXQgZm9yIDXigJMxMCBtaW51dGVzIHNvIHRoZSBjb2xvdXIgY29tZXMgb3V0LiBVc2UgYSBjb2xhbmRlciB0byByZW1vdmUgdGhlIGNhYmJhZ2UgYW5kIGtlZXAgdGhlIGNvbG91cmVkIGxpcXVpZCwgd2hpY2ggaXMgdGhlIGluZGljYXRvci4gU2FmZXR5OiBiZSB2ZXJ5IGNhcmVmdWwgcG91cmluZyB0aGUgaG90IHdhdGVyIGFuZCBhc2sgYW4gYWR1bHQgdG8gaGVscC4iLCAicGxhY2Vob2xkZXIiOiAiRmlyc3QgSeKApiBUaGVuIEnigKYgVG8gc3RheSBzYWZlIEnigKYiLCAid2h5IjogIlNvYWssIHN0cmFpbiAoa2VlcCB0aGUgbGlxdWlkKSwgYW5kIGJlIGNhcmVmdWwgd2l0aCBib2lsaW5nIHdhdGVyLiIsICJtYXJrcyI6IDMsICJjYWxjIjogIm5vIiwgImZvcm1zIjogW3sicmUiOiAiKD88IVtBLVphLXpdKSg/IXBIKD8hW0EtWmEtel0pKVtwUF1baEhdKD8hW0EtWmEtel0pIiwgIm5vdGUiOiAiJ3BoJyAvICdQSCcgc2hvdWxkIGJlIHdyaXR0ZW4gJ3BIJyAoc21hbGwgcCwgY2FwaXRhbCBIKSJ9XX0sIHsidHlwZSI6ICJ3cml0dGVuIiwgImxvIjogIlM1IiwgInByb21wdCI6ICI8Yj5FeHBsYWluIGhvdyBicnVzaGluZyB5b3VyIHRlZXRoIHdpdGggdG9vdGhwYXN0ZSBoZWxwcy48L2I+PGJyPlVzZSB0aGUgd29yZHMgPGI+YWNpZDwvYj4sIDxiPmFsa2FsaTwvYj4gYW5kIDxiPm5ldXRyYWxpc2U8L2I+LiBXcml0ZSAy4oCTMyBzZW50ZW5jZXMuIiwgImFuc3dlciI6ICJNb2RlbDogVG9vdGhwYXN0ZSBpcyBhIHdlYWsgYWxrYWxpLiBCYWN0ZXJpYSBhbmQgc3VnYXJ5IGZvb2QgbWFrZSBhY2lkIGluIG91ciBtb3V0aHMsIHdoaWNoIGNhbiBkYW1hZ2UgdGVldGguIFRoZSBhbGthbGkgaW4gdGhlIHRvb3RocGFzdGUgbmV1dHJhbGlzZXMgdGhlIGFjaWQsIHNvIHRoZSBwSCBtb3ZlcyB0b3dhcmRzIDcgYW5kIG91ciB0ZWV0aCBhcmUgcHJvdGVjdGVkLiIsICJwbGFjZWhvbGRlciI6ICJUb290aHBhc3RlIGlz4oCmIFRoZSBhY2lkIGluIG15IG1vdXRoIGNvbWVzIGZyb23igKYgVGhlIHRvb3RocGFzdGXigKYiLCAid2h5IjogIlRvb3RocGFzdGUgaXMgYSB3ZWFrIGFsa2FsaSB0aGF0IG5ldXRyYWxpc2VzIHRoZSBhY2lkIG1hZGUgYnkgYmFjdGVyaWEgYW5kIHN1Z2FyeSBmb29kLiIsICJtYXJrcyI6IDMsICJjYWxjIjogIm5vIiwgImZvcm1zIjogW3sicmUiOiAiKD88IVtBLVphLXpdKSg/IXBIKD8hW0EtWmEtel0pKVtwUF1baEhdKD8hW0EtWmEtel0pIiwgIm5vdGUiOiAiJ3BoJyAvICdQSCcgc2hvdWxkIGJlIHdyaXR0ZW4gJ3BIJyAoc21hbGwgcCwgY2FwaXRhbCBIKSJ9LCB7InJlIjogIlxcYmFuIGFsa2FsaW5lXFxiIiwgIm5vdGUiOiAiJ2FuIGFsa2FsaW5lJyBzaG91bGQgYmUgJ2FuIGFsa2FsaScgKG9yICdpcyBhbGthbGluZScpIn0sIHsicmUiOiAiXFxiYnkgbmV1dHJhbGlzW2V6XVxcYiIsICJub3RlIjogIidieSBuZXV0cmFsaXNlJyBzaG91bGQgYmUgJ2J5IG5ldXRyYWxpc2luZycifV19XX0="))));
 var PARENT_EMAILS = [atob("YWxleHZhbmRlcmxpcEBnbWFpbC5jb20="), atob("Y2F0X2FwcGxlYnlAbGl2ZS5jby51aw==")].join(",");
 var Q = TEST.questions, N = Q.length;
 var st = {who:"", a:{}, i:0, started:null, finished:null, done:false};
@@ -201,12 +201,34 @@ function review(){
 }
 
 /* ---------- marking ---------- */
-function normNum(s){
-  s = String(s).toLowerCase().replace(/[\u2212\u2013\u2014]/g,"-").replace(/\s+/g,"").replace(/^[a-z]=/,"").replace(/[.]$/,"");
-  var m = s.match(/^(-?\d+)\/(\d+)$/); if(m) return Number(m[1])/Number(m[2]);
-  if(/^-?(\d+\.?\d*|\.\d+)$/.test(s)) return Number(s);
+var NUMW = {}; "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty".split(" ").forEach(function(w,i){NUMW[w]=i;});
+/* Label / unit words that may sit next to a number WITHOUT changing the answer (never used for algebra answers). */
+var UNIT = "(?:ph|cm|mm|km|m|g|kg|ml|l|litres?|liters?|metres?|meters?|grams?|\u00b0c|\u00b0|c|degrees?|miles?|pounds?|pence|p|units?|minutes?|mins?|seconds?|hours?)";
+function isAlgebra(q){ if(q.algebra!==undefined) return !!q.algebra; return /class=['"]eq['"]/.test(q.prompt||""); }
+/* Number in an answer, or NaN. Accepts "7", "7.", "x = 7", "pH 7", "PH7", "p.h. 7", "pH seven", "seven", "7 cm", "£7", "minus three".
+   Rejects anything whose number differs ("17", "pH 14") or that has other words. Mirror of norm_num() in mark_results.py. */
+function normNum(s, algebra){
+  s = String(s).toLowerCase().replace(/[\u2212\u2013\u2014]/g,"-").replace(/\s+/g," ").trim();
+  s = s.replace(/p\.h\.?/g,"ph");
+  s = s.replace(/[.!?,;:]+$/,"").trim();
+  s = s.replace(/^(?:the answer is|my answer is|answer is|answer|ans|it is|it's|its|is)\s*[:=]?\s+/,"");
+  s = s.replace(/^[a-z]\s*=\s*/,"");
+  if(!algebra){
+    s = s.replace(/^[\u00a3$\u20ac]\s*/,"");
+    s = s.replace(/^ph\s*(?:of|is|=|:)?\s*/,"");
+    s = s.replace(/^(?:it is|it's|its|is)\s+/,"");
+  }
+  s = s.replace(/^(?:minus|negative)\s+(?=[\d.])/,"-").replace(/^-\s+/,"-");
+  var m = s.match(new RegExp("^(-?(?:\\d+(?:\\.\\d*)?|\\.\\d+)(?:/\\d+)?|(?:(?:minus|negative) )?[a-z]+)" + (algebra ? "" : "(?:\\s*" + UNIT + ")?") + "$"));
+  if(!m) return NaN;
+  var t = m[1], f = t.match(/^(-?\d+)\/(\d+)$/);
+  if(f) return Number(f[2]) ? Number(f[1])/Number(f[2]) : NaN;
+  if(/^-?(\d+\.?\d*|\.\d+)$/.test(t)) return Number(t);
+  var neg = /^(minus|negative) /.test(t), w = t.split(" ").pop();
+  if(Object.prototype.hasOwnProperty.call(NUMW,w)) return neg ? -NUMW[w] : NUMW[w];
   return NaN;
 }
+function normWord(s){ return String(s).toLowerCase().replace(/[^a-z ]/g,"").trim().replace(/^(?:(?:it is|its|it s|they are|called|a|an|the)\s+)+/,""); }
 function normExpr(s){
   s = String(s).toLowerCase().replace(/[\u2212\u2013]/g,"-").replace(/pence|p\b/g,"").replace(/[×*\s]/g,"");
   return s.split("+").filter(Boolean).sort().join("+");
@@ -216,9 +238,9 @@ function markOne(q, v){
   if(v===undefined || v===null || String(v).trim()==="") return "blank";
   if(q.type==="mc") return Number(v)===q.answer ? "ok" : "try";
   if(q.type==="short"){
-    if(q.kind==="num"){ var x = normNum(v); return q.accept.some(function(a){return Math.abs(normNum(a)-x)<1e-9;}) ? "ok" : "try"; }
+    if(q.kind==="num"){ var x = normNum(v, isAlgebra(q)); return q.accept.some(function(a){return Math.abs(normNum(a)-x)<1e-9;}) ? "ok" : "try"; }
     if(q.kind==="expr"){ var e = normExpr(v); return q.accept.some(function(a){return normExpr(a)===e;}) ? "ok" : "try"; }
-    var w = String(v).toLowerCase().replace(/[^a-z ]/g,"").trim();
+    var w = normWord(v);
     return (q.accept.indexOf(w)>=0 || lev(w, q.answer)<=2) ? "ok" : "try";
   }
   return "written";
@@ -226,18 +248,51 @@ function markOne(q, v){
 function shown(q, v){ if(q.type==="mc") return (v===undefined||v===null||v==="") ? "(blank)" : "ABCDEF"[v] + ") " + q.options[v]; return (v===undefined||String(v).trim()==="") ? "(blank)" : String(v).trim(); }
 function correctTxt(q){ return q.type==="mc" ? "ABCDEF"[q.answer] + ") " + q.options[q.answer] : q.answer; }
 
+/* ---------- readable results email ---------- */
+function qtext(q){ return plain(q.prompt.replace(/<span class=['"]tag-old['"]>.*?<\/span>/g,"").replace(/<br\s*\/?>/g," ")); }
+function ansText(q,v){ return q.type==="mc" ? (v===undefined||v===null||v==="" ? "(blank)" : q.options[v]) : shown(q,v); }
+function rightText(q){ return q.type==="mc" ? q.options[q.answer] : plain(q.answer); }
+/* word-wrap to w characters so mail apps never break a line mid-word; first = prefix of line 1, ind = prefix of later lines */
+function wrap(t, w, first, ind){
+  var out = [], isFirst = true;
+  String(t).trim().split("\n").forEach(function(para){
+    var words = para.split(/\s+/).filter(Boolean);
+    if(!words.length){ out.push(""); return; }
+    var cur = isFirst ? first : ind, has = false; isFirst = false;
+    words.forEach(function(wd){
+      if(has && (cur + " " + wd).length > w){ out.push(cur); cur = ind + wd; } else { cur += (has ? " " : "") + wd; }
+      has = true;
+    });
+    out.push(cur);
+  });
+  return out;
+}
+/* Grammar / word-form notes for typed answers. Never changes a mark. Mirror of form_notes() in mark_results.py. */
+function formNotes(q, text){
+  text = String(text===undefined||text===null ? "" : text);
+  if(!text.trim() || q.type==="mc") return [];
+  var notes = [];
+  if(q.type==="written" && !/^M/.test(q.lo)){
+    var t = text.replace(/\b(?:e\.g|i\.e|etc|vs)\./gi, "x");
+    if(/(?<![A-Za-z'\u2019])i(?![A-Za-z])/.test(t)) notes.push("'i' on its own should be a capital 'I'");
+    if(t.trim().split(/\s+/).length>=5 && /(?:^|[.!?]\s+)[a-z]/.test(t.trim())) notes.push("each sentence should start with a capital letter");
+  }
+  (q.forms||[]).forEach(function(f){ if(new RegExp(f.re).test(text) && notes.indexOf(f.note)<0) notes.push(f.note); });
+  return notes;
+}
+function section(title){ return [title, new Array(Math.min(title.length,40)+1).join("="), ""]; }
+
 function finish(){
   st.done = true; st.finished = new Date().toISOString(); save();
   $("nextBtn").classList.remove("hide");
-  var auto=0, got=0, wr=0, wrMarks=0, per={}, fb="", lines=[], data={};
+  var auto=0, got=0, wr=0, wrMarks=0, per={}, fb="", recs=[], data={};
   Q.forEach(function(q,k){
     var n=k+1, v=st.a[n], r=markOne(q,v);
     per[q.lo] = per[q.lo] || {got:0, of:0, wr:0};
     if(r==="written"||(q.type==="written")){ wr++; wrMarks += (q.marks||1); per[q.lo].wr++; r = (r==="blank") ? "blank-written" : "written"; }
     else { auto++; per[q.lo].of++; if(r==="ok"){got++; per[q.lo].got++;} }
     data[n] = (v===undefined ? null : v);
-    var tag = r==="ok" ? "✓" : r==="try" ? "✗" : r==="blank" ? "–" : "WRITTEN";
-    lines.push("Q"+n+" ["+q.lo+"] "+tag+" "+shown(q,v) + (r==="try"||r==="blank" ? "   (answer: "+plain(correctTxt(q))+")" : ""));
+    recs.push({n:n, q:q, r:r, v:v});
     var cls = r==="ok" ? "ok" : (r==="written"||r==="blank-written") ? "wr" : "try";
     var head = r==="ok" ? "✓ Yes – well done!" : r==="try" ? "Not quite – here's the answer: " + esc(plain(correctTxt(q))) : r==="blank" ? "Skipped – that's OK. The answer is: " + esc(plain(correctTxt(q))) : "💬 Mum & Alex will read this one.";
     fb += '<div class="fb '+cls+'"><div><span class="qnum">Q'+n+'</span> '+plain(q.prompt).slice(0,140)+'</div>'
@@ -247,20 +302,61 @@ function finish(){
   var t0 = st.started ? new Date(st.started) : null, t1 = new Date(st.finished);
   var mins = t0 ? Math.max(1, Math.round((t1-t0)/60000)) : "?";
   var when = t1.toLocaleString("en-GB",{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"Europe/London"});
+  var W = 70, who = st.who;
+  var calcTxt = TEST.calc_short.replace("Calculator: ","") + (Q.some(function(x){return x.calc==="yes";}) ? " (except questions marked allowed)" : "");
   var head = [
     "END-OF-WEEK CHECK RESULTS",
-    "Subject: " + TEST.title + " – " + TEST.week_label,
-    "Child: " + st.who,
-    "Finished: " + when + " (UK) – took about " + mins + " min",
-    "Calculator rule: " + TEST.calc_short.replace("Calculator: ","") + (Q.some(function(x){return x.calc==="yes";}) ? " (except questions marked allowed)" : ""),
-    "Auto-marked: " + got + " / " + auto,
-    "Written answers to mark: " + wr + " (" + wrMarks + " marks)",
+    "",
+    "Who: " + who,
+    "Subject: " + TEST.title,
+    "Week: " + TEST.week_label,
+    "Finished: " + when + " (UK)",
+    "Time taken: about " + mins + " min",
+    "Calculator rule: " + calcTxt,
+    "Auto-mark score: " + got + " of " + auto,
+    "Written answers: " + wr + " (" + wrMarks + " marks) - for Mum & Alex to mark",
     ""];
-  var byLo = ["", "By learning outcome (auto-marked):"];
+  var right = recs.filter(function(x){return x.r==="ok";}),
+      wrong = recs.filter(function(x){return x.r==="try"||x.r==="blank";}),
+      writ  = recs.filter(function(x){return x.r==="written"||x.r==="blank-written";});
+  var body = [];
+  body = body.concat(section("RIGHT (" + right.length + ")"));
+  if(!right.length) body.push("None this time.", "");
+  right.forEach(function(x){
+    body = body.concat(wrap(qtext(x.q), W, "Q" + x.n + ". ", "    "), wrap(ansText(x.q,x.v), W, "    " + who + " answered: ", "      "), "");
+  });
+  body = body.concat(section("NOT QUITE (" + wrong.length + ")"));
+  if(!wrong.length) body.push("None - all the quiz questions were right!", "");
+  wrong.forEach(function(x){
+    body = body.concat(wrap(qtext(x.q), W, "Q" + x.n + ". ", "    "),
+      x.r==="blank" ? ["    " + who + " left this blank."] : wrap(ansText(x.q,x.v), W, "    " + who + " answered: ", "      "),
+      wrap(rightText(x.q), W, "    Correct answer: ", "      "),
+      x.q.why ? wrap(x.q.why, W, "    Why: ", "      ") : [], "");
+  });
+  body = body.concat(section("WRITTEN ANSWERS (" + writ.length + ") - for Mum & Alex to mark"));
+  writ.forEach(function(x){
+    body = body.concat(wrap(qtext(x.q) + " (" + (x.q.marks||1) + " marks)", W, "Q" + x.n + ". ", "    "));
+    if(x.r==="blank-written") body.push("    " + who + " left this blank.");
+    else { body.push("    " + who + " wrote:"); body = body.concat(wrap("\u201c" + String(x.v).trim() + "\u201d", W, "      ", "      ")); }
+    body.push("");
+  });
+  var gram = [];
+  body = body.concat(section("GRAMMAR AND WORD FORMS (marks not changed)"));
+  recs.forEach(function(x){ var nn = formNotes(x.q, x.v); if(nn.length) gram.push({n:x.n, notes:nn}); });
+  if(!gram.length) body.push("Nothing to flag.", "");
+  gram.forEach(function(g){
+    body.push("Q" + g.n + ":");
+    g.notes.forEach(function(t){ body = body.concat(wrap(t, W, "    - ", "      ")); });
+    body.push("");
+  });
+  var byLo = ["BY TOPIC (auto-marked)", "======================", ""];
   Object.keys(TEST.outcomes).forEach(function(lo){ var p = per[lo]; if(!p) return;
-    byLo.push(lo + ": " + (p.of ? p.got + "/" + p.of : "–") + (p.wr ? " + " + p.wr + " written" : "")); });
+    byLo = byLo.concat(wrap(lo + ": " + (p.of ? p.got + " of " + p.of : "none auto-marked") + (p.wr ? " + " + p.wr + " written" : "") + " - " + TEST.outcomes[lo], W, "", "    ")); });
+  /* DATA block (for mark_results.py): compact JSON; every space is written as \u0020 so a mail app that
+     wraps long lines (and drops the space it wraps at) cannot change the answers. */
   var payload = {v:1, test:TEST.test_id, who:st.who, started:st.started, finished:st.finished, a:data};
-  var report = head.concat(lines, byLo, ["", "---DATA---", JSON.stringify(payload)]).join("\n");
+  var json = JSON.stringify(payload).replace(/ /g, "\\u0020");
+  var report = head.concat(body, byLo, ["", "---DATA---", "(for the marking script - please leave this part as it is)", json]).join("\n");
   st.report = report; st.got = got; st.auto = auto; save();
   $("scoreTxt").textContent = "You got " + got + " out of " + auto + " quiz questions right.";
   $("scoreSub").textContent = wr ? "Mum & Alex will read your " + (wr===1 ? "written answer" : wr + " written answers") + " too." : "";
@@ -287,7 +383,7 @@ $("backBtn").addEventListener("click", back);
 $("finishBtn").addEventListener("click", finish);
 $("sendBtn").addEventListener("click", send);
 $("copyBtn").addEventListener("click", copy);
-window.__wk = {state:function(){return st;}, finish:finish, mark:markOne, Q:Q};
+window.__wk = {state:function(){return st;}, finish:finish, mark:markOne, Q:Q, formNotes:formNotes, normNum:normNum, isAlgebra:isAlgebra};
 })();
 </script>
 </body>
