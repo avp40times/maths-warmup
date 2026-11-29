@@ -352,10 +352,10 @@ function finish(){
   var byLo = ["BY TOPIC (auto-marked)", "======================", ""];
   Object.keys(TEST.outcomes).forEach(function(lo){ var p = per[lo]; if(!p) return;
     byLo = byLo.concat(wrap(lo + ": " + (p.of ? p.got + " of " + p.of : "none auto-marked") + (p.wr ? " + " + p.wr + " written" : "") + " - " + TEST.outcomes[lo], W, "", "    ")); });
-  /* DATA block (for mark_results.py): compact JSON; every space is written as \u0020 so a mail app that
-     wraps long lines (and drops the space it wraps at) cannot change the answers. */
+  /* DATA block (for mark_results.py): plain compact JSON. If a mail app wraps this long line, mark_results.py rejoins it
+     and restores any spaces lost at the wrap from the readable answers above. */
   var payload = {v:1, test:TEST.test_id, who:st.who, started:st.started, finished:st.finished, a:data};
-  var json = JSON.stringify(payload).replace(/ /g, "\\u0020");
+  var json = JSON.stringify(payload);
   var report = head.concat(body, byLo, ["", "---DATA---", "(for the marking script - please leave this part as it is)", json]).join("\n");
   st.report = report; st.got = got; st.auto = auto; save();
   $("scoreTxt").textContent = "You got " + got + " out of " + auto + " quiz questions right.";
